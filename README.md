@@ -36,24 +36,24 @@
 
 ### 1. Клонирование репозитория
 
-```bash
+
 git clone https://github.com/Tkaheva/habit-tracker-bot.git
 cd habit-tracker-bot
-2. Установка зависимостей
+### 2. Установка зависимостей
 Убедитесь, что у вас Python 3.10+.
-bash
+
 pip install -r requirements.txt
-3. Получение токена бота
+### 3. Получение токена бота
 Откройте Telegram → найдите @BotFather.
 Отправьте /newbot, задайте имя и username.
 Скопируйте выданный токен вида 1234567890:AA....
 Никогда не коммитьте токен в репозиторий. Храните его только в переменной окружения или в файле .env, который добавлен в .gitignore.
-4. Настройка окружения
-bash
+### 4. Настройка окружения
+
 cp .env.example .env
 # Откройте .env и вставьте токен:
 # BOT_TOKEN=ваш_токен_от_BotFather
-5. Запуск бота
+### 5. Запуск бота
 Windows (PowerShell):
 powershell
 $env:BOT_TOKEN="ваш_токен_от_BotFather"
@@ -69,7 +69,7 @@ python bot.py
 В консоли появится:
 INFO:aiogram.dispatcher:Start polling
 Бот готов — откройте его в Telegram и отправьте /start.
-6. Запуск через Docker (опционально)
+### 6. Запуск через Docker (опционально)
 bash
 docker build -t habit-bot .
 docker run --env-file .env habit-bot
