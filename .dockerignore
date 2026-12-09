@@ -1,0 +1,7 @@
+.git
+__pycache__/
+*.pyc
+.env
+habits_data.json
+*.session
+*.session-journal
