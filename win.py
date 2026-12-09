@@ -20,10 +20,12 @@ from aiogram.types import (
 
 #  НАСТРОЙКА БОТА
 
-BOT_TOKEN = os.getenv(
-    "BOT_TOKEN",
-    "8966498318:AAGmD0DRwsKoruxZdo9aySidmbt0ZmbPGVQ",  
-)
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+if not BOT_TOKEN:
+    raise RuntimeError(
+        "BOT_TOKEN не задан. Установите переменную окружения "
+        "BOT_TOKEN или скопируйте .env.example в .env."
+    )
 
 DATA_FILE = Path("habits_data.json")
 WEEKDAYS_RU = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"]
